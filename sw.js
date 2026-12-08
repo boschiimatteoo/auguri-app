@@ -1,5 +1,5 @@
 // Service worker: salva sul telefono tutto ciò che la scena usa, così funziona anche offline.
-const CACHE = 'auguri-v1';
+const CACHE = 'auguri-v2';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => {
